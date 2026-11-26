@@ -16,7 +16,7 @@
 
 ## 🚀 Project Overview
 
-**Explainable GitHub Issue Recommender V2** is an AI-driven recommendation platform designed to help developers discover open-source GitHub issues tailored precisely to their skills, programming language proficiency, framework experience, and domain interests.
+**Explainable GitHub Issue Recommendation System** is an AI-driven recommendation platform designed to help developers discover open-source GitHub issues tailored precisely to their skills, programming language proficiency, framework experience, and domain interests.
 
 Unlike conventional search mechanisms that rely strictly on keyword matching, this platform employs a **hybrid AI recommendation engine**. It retrieves live open issues via the GitHub API, computes deep semantic vector embeddings using sentence-transformers, evaluates explicit technical compatibility, and incorporates repository metadata (such as stars, forks, recency, and beginner-friendly labels).
 
